@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10110f">
+    <title>Eternal Ascent — Idle Cultivation</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Eternal Ascent home">
+          <span class="brand-mark">✦</span>
+          <span>ETERNAL <b>ASCENT</b></span>
+        </a>
+        <div class="save-state"><span class="save-dot"></span><span id="save-status">Saved locally</span></div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="eyebrow"><span class="eyebrow-line"></span> AN IDLE CULTIVATION ODYSSEY</div>
+          <h1>Become <span>eternal.</span></h1>
+          <p id="realm-intro">Begin with nothing but a body, and train until the world itself becomes too small.</p>
+          <div class="realm-line">
+            <span id="realm-label">MORTAL REALM</span>
+            <span class="realm-rule"></span>
+            <span id="era-label">THE FIRST AGE</span>
+          </div>
+        </section>
+
+        <section class="journey" aria-label="Your journey">
+          <div class="journey-step active" data-realm="body"><span>01</span><b>Body</b></div>
+          <div class="journey-step" data-realm="qi"><span>02</span><b>Inner Qi</b></div>
+          <div class="journey-step" data-realm="mana"><span>03</span><b>Mana</b></div>
+          <div class="journey-step" data-realm="divinity"><span>04</span><b>Divinity</b></div>
+          <div class="journey-step" data-realm="titans"><span>05</span><b>Titans</b></div>
+          <div class="journey-step" data-realm="primordials"><span>06</span><b>Primordials</b></div>
+        </section>
+
+        <section class="dashboard">
+          <div class="main-column">
+            <article class="panel focus-panel">
+              <div class="panel-heading">
+                <div>
+                  <div class="eyebrow" id="phase-kicker">MORTAL TRAINING</div>
+                  <h2 id="phase-title">Build your body</h2>
+                </div>
+                <div class="phase-icon" id="phase-icon" aria-hidden="true">◈</div>
+              </div>
+              <p class="panel-copy" id="phase-copy"></p>
+              <div class="primary-resource">
+                <div class="resource-heading"><span id="resource-name">Strength</span><span id="resource-value">0</span></div>
+                <div class="meter"><span id="resource-meter"></span></div>
+                <div class="meter-caption"><span id="resource-rate">+0 / sec</span><span id="resource-goal">Limit 100</span></div>
+              </div>
+              <div id="phase-controls" class="phase-controls"></div>
+              <div id="powers" class="powers" hidden></div>
+            </article>
+
+            <article class="panel upgrade-panel">
+              <div class="panel-heading compact">
+                <div><div class="eyebrow">INVEST IN YOURSELF</div><h2>Refinements</h2></div>
+                <span class="upgrade-count" id="upgrade-count">0 upgrades</span>
+              </div>
+              <div class="upgrade-list" id="upgrade-list"></div>
+            </article>
+          </div>
+
+          <aside class="side-column">
+            <article class="panel stats-panel">
+              <div class="eyebrow">YOUR LEGACY</div>
+              <h2>Beyond the mortal</h2>
+              <div class="stat-row"><span>Divine shards</span><b id="shards-value">0</b></div>
+              <div class="stat-row"><span>Worshippers</span><b id="followers-value">0</b></div>
+              <div class="stat-row"><span>God level</span><b id="god-level">Mortal</b></div>
+              <div class="stat-row"><span>Eons endured</span><b id="eons-value">0</b></div>
+              <div class="legacy-note" id="legacy-note">Your legend has yet to begin.</div>
+              <div class="tier-powers" id="tier-powers"></div>
+            </article>
+
+            <article class="panel battle-panel">
+              <div class="eyebrow">THE DIVINE TRIALS</div>
+              <h2 id="boss-heading">A pantheon awaits</h2>
+              <div class="boss-card">
+                <div class="boss-glyph" id="boss-glyph">☼</div>
+                <div><div class="boss-label" id="boss-group">OLYMPIANS</div><div class="boss-name" id="boss-name">Zeus</div></div>
+              </div>
+              <p id="boss-description">Earn divine favor through prayer. When your power is enough, challenge the gods.</p>
+              <div class="boss-progress"><span id="boss-progress-label">0 / 12 gods</span><span id="boss-progress-count">0 defeated</span></div>
+              <button class="button battle-button" id="battle-button" type="button" disabled>Not ready to challenge</button>
+              <button class="text-button" id="ascend-button" type="button" hidden>✦ &nbsp; Become a god</button>
+            </article>
+          </aside>
+        </section>
+        <footer><span>Progress is saved on this device.</span><button id="reset-button" type="button">Start a new legend</button></footer>
+      </main>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </body>
+</html>
