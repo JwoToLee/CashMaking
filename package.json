@@ -1,0 +1,13 @@
+{
+  "name": "eternal-ascent",
+  "version": "1.0.0",
+  "description": "A long-form idle cultivation game",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 4173"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
